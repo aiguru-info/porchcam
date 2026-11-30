@@ -12,7 +12,7 @@ version_schema: none
 section: video
 priority: optional
 maintainer: dblagbro <noreply@users.noreply.github.com>
-homepage: https://github.com/dblagbro/porchcam
+homepage: https://github.com/aiguru-info/porchcam
 license: MIT
 description: |
   Two or more cameras to an NVR, desktop overlays, and a virtual webcam.
